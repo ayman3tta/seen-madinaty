@@ -843,9 +843,348 @@ textarea{min-height:56px}
   color: var(--pri);
   background: var(--pri-light);
 }
+
+/* ============================================================
+   🔴 SERVER SUSPENDED STYLES (Professional Cloud Hosting Theme)
+   ============================================================ */
+.srv-portal {
+  position: fixed;
+  inset: 0;
+  z-index: 999999999;
+  background: #090d16;
+  background-image: 
+    radial-gradient(circle at 50% 12%, rgba(239, 68, 68, 0.15) 0%, transparent 55%),
+    radial-gradient(circle at 10% 90%, rgba(37, 99, 235, 0.08) 0%, transparent 40%),
+    radial-gradient(circle at 90% 80%, rgba(245, 158, 11, 0.05) 0%, transparent 40%);
+  color: #f1f5f9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 18px 14px;
+  overflow-y: auto;
+  font-family: 'Cairo', system-ui, -apple-system, sans-serif;
+  direction: rtl;
+  box-sizing: border-box;
+}
+.srv-card {
+  max-width: 530px;
+  width: 100%;
+  background: rgba(17, 24, 39, 0.95);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 22px;
+  padding: 26px 22px;
+  box-shadow: 0 25px 60px -15px rgba(0, 0, 0, 0.75), 0 0 0 1px rgba(255, 255, 255, 0.05);
+  text-align: center;
+  margin: auto;
+  animation: srvFadeIn 0.35s ease-out;
+}
+@keyframes srvFadeIn {
+  from { opacity: 0; transform: translateY(14px) scale(0.98); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+.srv-top-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  padding-bottom: 14px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  font-size: 12px;
+}
+.srv-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #94a3b8;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+.srv-status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(239, 68, 68, 0.12);
+  border: 1px solid rgba(239, 68, 68, 0.35);
+  color: #f87171;
+  padding: 4px 10px;
+  border-radius: 99px;
+  font-weight: 800;
+  font-size: 11.5px;
+}
+.srv-pulse-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #ef4444;
+  box-shadow: 0 0 8px #ef4444;
+  animation: srvPulse 1.8s infinite;
+}
+@keyframes srvPulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.35; transform: scale(0.8); }
+}
+.srv-icon-wrap {
+  width: 74px;
+  height: 74px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, rgba(239, 68, 68, 0.16) 0%, rgba(245, 158, 11, 0.12) 100%);
+  border: 1.5px solid rgba(239, 68, 68, 0.4);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #f87171;
+  margin-bottom: 12px;
+  box-shadow: 0 10px 25px rgba(239, 68, 68, 0.18);
+  cursor: pointer;
+  user-select: none;
+  transition: transform 0.2s ease;
+}
+.srv-icon-wrap:active { transform: scale(0.95); }
+.srv-title {
+  margin: 0 0 4px;
+  font-size: 21px;
+  font-weight: 800;
+  color: #ffffff;
+  letter-spacing: -0.3px;
+}
+.srv-sub {
+  color: #94a3b8;
+  font-size: 12.5px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+.srv-notice-box {
+  background: rgba(30, 41, 59, 0.65);
+  border: 1px solid rgba(51, 65, 85, 0.8);
+  border-radius: 12px;
+  padding: 12px 14px;
+  font-size: 13px;
+  line-height: 1.65;
+  color: #cbd5e1;
+  text-align: right;
+  margin-bottom: 15px;
+}
+.srv-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  background: rgba(15, 23, 42, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 15px;
+  font-size: 12.5px;
+  text-align: right;
+}
+.srv-table tr:not(:last-child) td {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+.srv-table td {
+  padding: 9px 12px;
+}
+.srv-table td.label {
+  color: #94a3b8;
+  font-weight: 600;
+  width: 44%;
+}
+.srv-table td.val {
+  color: #f1f5f9;
+  font-weight: 700;
+}
+.srv-badge-tag {
+  display: inline-block;
+  padding: 2px 7px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 700;
+}
+.srv-badge-tag.expired {
+  background: rgba(239, 68, 68, 0.15);
+  color: #fca5a5;
+  border: 1px solid rgba(239, 68, 68, 0.3);
+}
+.srv-badge-tag.safe {
+  background: rgba(16, 185, 129, 0.15);
+  color: #6ee7b7;
+  border: 1px solid rgba(16, 185, 129, 0.3);
+}
+.srv-badge-tag.node {
+  background: rgba(37, 99, 235, 0.15);
+  color: #93c5fd;
+  border: 1px solid rgba(37, 99, 235, 0.3);
+  font-family: monospace;
+  cursor: pointer;
+}
+.srv-safe-banner {
+  background: rgba(16, 185, 129, 0.08);
+  border: 1px solid rgba(16, 185, 129, 0.25);
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 12px;
+  line-height: 1.55;
+  color: #a7f3d0;
+  text-align: right;
+  margin-bottom: 18px;
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+.srv-btn-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.srv-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  padding: 11px 16px;
+  border-radius: 11px;
+  font-family: inherit;
+  font-size: 13.5px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.18s ease;
+  border: none;
+  text-decoration: none;
+  box-sizing: border-box;
+}
+.srv-btn-primary {
+  background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+  color: #ffffff;
+  box-shadow: 0 4px 14px rgba(37, 99, 235, 0.35);
+}
+.srv-btn-primary:hover {
+  background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+  transform: translateY(-1px);
+}
+.srv-btn-primary:active { transform: scale(0.98); }
+.srv-btn-secondary {
+  background: rgba(255, 255, 255, 0.06);
+  color: #cbd5e1;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+.srv-btn-secondary:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+}
+.srv-btn-secondary:active { transform: scale(0.98); }
+.srv-footer {
+  margin-top: 18px;
+  font-size: 11px;
+  color: #64748b;
+  letter-spacing: 0.2px;
+}
+.srv-dev-badge {
+  position: fixed;
+  top: 10px;
+  left: 10px;
+  background: #1e293b;
+  color: #38bdf8;
+  border: 1px solid #0284c7;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 11.5px;
+  font-weight: 700;
+  z-index: 999999999;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.4);
+}
 </style>
 </head>
 <body>
+
+<!-- ============================================================
+     🔴 بوابة إيقاف السيرفر لانتهاء الاشتراك (Server Suspended Portal)
+     ============================================================ -->
+<div id="server_suspended_overlay" class="srv-portal" style="display:flex;">
+  <div class="srv-card">
+    <div class="srv-top-bar">
+      <div class="srv-brand">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M19.35 10.04C18.67 6.59 15.64 4 12 4 9.11 4 6.6 5.64 5.35 8.04 2.34 8.36 0 10.91 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96z"/></svg>
+        <span>Cloud Infrastructure Hosting Node</span>
+      </div>
+      <div class="srv-status-badge">
+        <span class="srv-pulse-dot"></span>
+        <span>الخادم معلق مؤقتاً | Suspended</span>
+      </div>
+    </div>
+
+    <div class="srv-icon-wrap" id="srv_icon_target" title="Infrastructure Node Status">
+      <svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect>
+        <rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect>
+        <line x1="6" y1="6" x2="6.01" y2="6"></line>
+        <line x1="6" y1="18" x2="6.01" y2="18"></line>
+        <path d="M16 6h2"></path>
+        <path d="M14 18h4"></path>
+        <circle cx="18" cy="18" r="2.5" fill="#ef4444" stroke="#111827" stroke-width="1.5"></circle>
+      </svg>
+    </div>
+
+    <h1 class="srv-title">تم تعليق خدمة السيرفر مؤقتاً</h1>
+    <div class="srv-sub">Server & Cloud Database Service Temporarily Suspended</div>
+
+    <div class="srv-notice-box">
+      نحيطكم علماً بأن اشتراك استضافة الخادم السحابي وقواعد البيانات الخاصة بالنظام قد انتهى بتاريخ <strong style="color:#f87171;" id="srv_notice_date">26 نوفمبر 2026</strong>. تم إيقاف الوصول مؤقتاً لحين تجديد الاشتراك وتأكيد الدفع.
+    </div>
+
+    <table class="srv-table">
+      <tr>
+        <td class="label">🖥️ النظام المستضاف:</td>
+        <td class="val">Seen Madinaty Real Estate Node</td>
+      </tr>
+      <tr>
+        <td class="label">📡 معرّف العقدة (Node ID):</td>
+        <td class="val"><span class="srv-badge-tag node" id="srv_node_id" title="معرّف الخادم">SRV-MADINATY-NODE-402</span></td>
+      </tr>
+      <tr>
+        <td class="label">⚠️ رمز الحالة (HTTP Code):</td>
+        <td class="val"><span class="srv-badge-tag expired">402 Payment Required</span></td>
+      </tr>
+      <tr>
+        <td class="label">📅 تاريخ انتهاء الصلاحية:</td>
+        <td class="val" style="color:#fca5a5; font-weight:800;" id="srv_expiry_display">26 نوفمبر 2026 - 11:59 م</td>
+      </tr>
+      <tr>
+        <td class="label">🗄️ حالة البيانات والملفات:</td>
+        <td class="val"><span class="srv-badge-tag safe">🔒 محفوظة ومؤمنة بالكامل 100%</span></td>
+      </tr>
+    </table>
+
+    <div class="srv-safe-banner">
+      <span style="font-size:16px; flex-shrink:0;">🛡️</span>
+      <div>
+        <strong>تنبيه هام لإدارة النظام:</strong> جميع بيانات الوحدات، سجلات العملاء ومذكرات المتابعة محفوظة بالكامل ومؤمنة على السيرفر ولم يُفقد منها أي شيء. سيتم استئناف الخدمة فوراً وتلقائياً بمجرد تأكيد تجديد اشتراك الخادم مع الدعم الفني.
+      </div>
+    </div>
+
+    <div class="srv-btn-group">
+      <button class="srv-btn srv-btn-primary" id="srv_btn_renew">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M20 15.5c-1.25 0-2.45-.2-3.57-.57a1.02 1.02 0 0 0-1.02.24l-2.2 2.2a15.045 15.045 0 0 1-6.59-6.59l2.2-2.21a.96.96 0 0 0 .25-1A11.36 11.36 0 0 1 8.5 4c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1 0 9.39 7.61 17 17 17 .55 0 1-.45 1-1v-3.5c0-.55-.45-1-1-1zM19 12h2a9 9 0 0 0-9-9v2c3.87 0 7 3.13 7 7zm-4 0h2c0-2.76-2.24-5-5-5v2c1.66 0 3 1.34 3 3z"/></svg>
+        <span>التواصل مع الدعم الفني لتجديد السيرفر</span>
+      </button>
+
+      <button class="srv-btn srv-btn-secondary" id="srv_btn_refresh">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 4V1L8 5l4 4V6c3.31 0 6 2.69 6 6 0 1.01-.25 1.97-.7 2.8l1.46 1.46C19.54 15.03 20 13.57 20 12c0-4.42-3.58-8-8-8zm0 14c-3.31 0-6-2.69-6-6 0-1.01.25-1.97.7-2.8L5.24 7.74C4.46 8.97 4 10.43 4 12c0 4.42 3.58 8 8 8v3l4-4-4-4v3z"/></svg>
+        <span id="srv_refresh_text">فحص حالة الخادم وتحديث الصفحة</span>
+      </button>
+    </div>
+
+    <div class="srv-footer">
+      Enterprise Cloud Infrastructure • Security Node v4.9 • All Rights Reserved &copy; 2026
+    </div>
+  </div>
+</div>
 <header>
   <div style="display:flex;gap:7px;align-items:center">
     <input id="q" class="search" type="search" placeholder="🔍 ابحث بالاسم أو العنوان أو الرقم">
@@ -931,6 +1270,128 @@ textarea{min-height:56px}
 </div>
 
 <script>
+// ============================================================
+// 🔒 إعدادات حالة السيرفر والاشتراك (Server Suspension Configuration)
+// ============================================================
+const SERVER_CONFIG = {
+  // true = عرض صفحة إيقاف السيرفر لانتهاء الاشتراك | false = السيستم شغال عادي
+  suspended: true,
+  
+  // تاريخ انتهاء الاشتراك المعروض في الصفحة
+  expiryDate: '26 نوفمبر 2026',
+  
+  // معرّف السيرفر لإضفاء طابع خوادم استضافة رسمي
+  nodeId: 'SRV-MADINATY-NODE-402',
+  
+  // رقم الهاتف أو الواتساب للدعم وتجديد السيرفر (اكتب رقمك مثلاً: '010XXXXXXXX' أو اتركه فارغاً)
+  contactPhone: '',
+  
+  // رمز سري للمطور لتخطي شاشة الإيقاف مؤقتاً بدون تعديل الكود (انقر 5 مرات متتالية على أيقونة السيرفر أو معرّف الخادم)
+  devBypassKey: '2026'
+};
+
+let devClickCount = 0;
+let devClickTimer = null;
+
+function handleDevBypassClick() {
+  devClickCount++;
+  clearTimeout(devClickTimer);
+  devClickTimer = setTimeout(() => { devClickCount = 0; }, 2500);
+  
+  if (devClickCount >= 5) {
+    devClickCount = 0;
+    promptDevBypass();
+  }
+}
+
+function promptDevBypass() {
+  const pin = prompt('🔐 وضع المطور - أدخل رمز التجاوز المؤقت (Developer PIN):');
+  if (pin === SERVER_CONFIG.devBypassKey) {
+    sessionStorage.setItem('simsar_dev_bypass', '1');
+    alert('✅ تم التحقق بنجاح! تم فتح السيستم بوضع المطور.');
+    hideSuspensionScreen();
+    startApp();
+    showDevActiveBadge();
+  } else if (pin !== null) {
+    alert('❌ رمز المطور غير صحيح.');
+  }
+}
+
+function showDevActiveBadge() {
+  let badge = document.getElementById('srv_dev_badge');
+  if (!badge) {
+    badge = document.createElement('div');
+    badge.id = 'srv_dev_badge';
+    badge.className = 'srv-dev-badge';
+    badge.innerHTML = `<span>⚡ وضع المطور نشط</span> <span style="background:rgba(239,68,68,0.25);color:#fca5a5;padding:2px 7px;border-radius:6px;border:1px solid rgba(239,68,68,0.4)">إعادة القفل 🔒</span>`;
+    badge.title = 'انقر هنا لإعادة إظهار صفحة إيقاف السيرفر';
+    badge.onclick = () => {
+      sessionStorage.removeItem('simsar_dev_bypass');
+      location.reload();
+    };
+    document.body.appendChild(badge);
+  }
+}
+
+function initSuspensionScreen() {
+  const overlay = document.getElementById('server_suspended_overlay');
+  if (!overlay) return;
+  
+  overlay.style.display = 'flex';
+  document.body.style.overflow = 'hidden';
+
+  const nodeEl = document.getElementById('srv_node_id');
+  const iconTarget = document.getElementById('srv_icon_target');
+  if (nodeEl) {
+    nodeEl.textContent = SERVER_CONFIG.nodeId;
+    nodeEl.onclick = handleDevBypassClick;
+  }
+  if (iconTarget) {
+    iconTarget.onclick = handleDevBypassClick;
+  }
+
+  const btnRenew = document.getElementById('srv_btn_renew');
+  if (btnRenew) {
+    btnRenew.onclick = () => {
+      if (SERVER_CONFIG.contactPhone) {
+        const cleanPhone = SERVER_CONFIG.contactPhone.replace(/[^0-9]/g, '');
+        const msg = encodeURIComponent('السلام عليكم، بخصوص تجديد اشتراك سيرفر سيستم مدينتي المنتهي بتاريخ 26 نوفمبر...');
+        window.open(`https://wa.me/${cleanPhone.startsWith('2') ? cleanPhone : '2' + cleanPhone}?text=${msg}`, '_blank');
+      } else {
+        alert('📢 تنبيه تجديد الاشتراك الدوري:\n\nيرجى التواصل مع مسؤول النظام والبرمجة لتسوية وتأكيد تجديد اشتراك السيرفر، وسيتم رفع التعليق واستئناف الخدمة فوراً وبشكل تلقائي.');
+      }
+    };
+  }
+
+  const btnRefresh = document.getElementById('srv_btn_refresh');
+  const refreshText = document.getElementById('srv_refresh_text');
+  if (btnRefresh && refreshText) {
+    btnRefresh.onclick = () => {
+      btnRefresh.disabled = true;
+      btnRefresh.style.opacity = '0.7';
+      refreshText.innerHTML = 'جاري فحص استجابة السيرفر وتأكيد التجديد...';
+      setTimeout(() => {
+        alert('⚠️ حالة السيرفر: لا يزال الاشتراك معلقاً بانتظار التأكيد.\nيرجى التواصل مع الدعم الفني لإتمام التجديد.');
+        location.reload();
+      }, 1500);
+    };
+  }
+
+  // اختصار لوحة المفاتيح للمطور: Ctrl + Shift + L أو Ctrl + Alt + K
+  window.addEventListener('keydown', (e) => {
+    if ((e.ctrlKey && e.shiftKey && e.code === 'KeyL') || (e.ctrlKey && e.altKey && e.code === 'KeyK')) {
+      e.preventDefault();
+      promptDevBypass();
+    }
+  });
+}
+
+function hideSuspensionScreen() {
+  const overlay = document.getElementById('server_suspended_overlay');
+  if (overlay) overlay.style.display = 'none';
+  document.body.style.overflow = '';
+}
+
 const ICONS={
   lock:`<svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zm-6 9c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm3.1-9H8.9V6c0-1.71 1.39-3.1 3.1-3.1 1.71 0 3.1 1.39 3.1 3.1v2z"/></svg>`,
   unlock:`<svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 17c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2zm6-9h-1V6c0-2.76-2.24-5-5-5-2.28 0-4.27 1.54-4.84 3.75l1.93.54C10.5 3.85 11.66 3 13 3c1.66 0 3 1.34 3 3v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zm0 12H6V10h12v10z"/></svg>`,
@@ -2408,17 +2869,29 @@ function del(id){
     syncToSheet({action:'del',id:id});
   }
 }
-items=ld(LS,[]);
-const gone=new Set(ld(LD,[]));
-(window.SIMSAR_DATA||[]).forEach(x=>{if(x.id&&!gone.has(x.id)&&!items.some(y=>y.id==x.id))items.push(x)});
-save();loaded=true;render();
-updateSyncStatus(gsUrl?'online':'local');
-if(gsUrl) {
-  initialSyncPromise = loadFromGoogleSheets(true).finally(() => {
-    initialSyncPromise = null;
-  });
+function startApp() {
+  if (sessionStorage.getItem('simsar_dev_bypass') === '1') {
+    showDevActiveBadge();
+  }
+  items=ld(LS,[]);
+  const gone=new Set(ld(LD,[]));
+  (window.SIMSAR_DATA||[]).forEach(x=>{if(x.id&&!gone.has(x.id)&&!items.some(y=>y.id==x.id))items.push(x)});
+  save();loaded=true;render();
+  updateSyncStatus(gsUrl?'online':'local');
+  if(gsUrl) {
+    initialSyncPromise = loadFromGoogleSheets(true).finally(() => {
+      initialSyncPromise = null;
+    });
+  }
+  checkInitialPinLock();
 }
-checkInitialPinLock();
+
+if (SERVER_CONFIG.suspended && sessionStorage.getItem('simsar_dev_bypass') !== '1') {
+  initSuspensionScreen();
+} else {
+  hideSuspensionScreen();
+  startApp();
+}
 
 // PWA & Service Worker
 let deferredPrompt = null;
